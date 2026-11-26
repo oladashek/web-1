@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дарья Казакова — Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключение шрифтов без засечек -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+        <a href="#" class="logo">Дарья Казакова / 5-МВ-4</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+            <span class="menu-icon"></span>
+            <span class="sr-only">Меню</span>
+        </button>
+        <nav id="main-nav" class="main-nav">
+            <a href="#about">О себе</a>
+            <a href="#education">Образование</a>
+            <a href="#skills">Навыки</a>
+            <a href="#projects">Проекты</a>
+            <a href="#contacts">Контакты</a>
+            <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему">
+                <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">Прикладная информатика в дизайне</p>
+                <h1>Казакова Дарья</h1>
+                <p class="hero-desc">Студентка 5 курса СПбГУПТД. Создаю цифровые продукты, где логика кода встречается с визуальной культурой.</p>
+                <a href="#projects" class="btn">Смотреть работы</a>
+            </div>
+            <div class="hero-image">
+                 <img src="img/ava.jpg" alt="Иллюстрация" class="hero-img">
+            </div>
+        </section>
+
+        <!-- О себе и Образование -->
+        <section id="about" class="section about-section">
+            <div class="section-header">
+                <h2>О себе</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Меня зовут Дарья. Я учусь на направлении «Прикладная информатика в дизайне» в Санкт-Петербургском государственном университете промышленных технологий и дизайна (СПбГУПТД).</p>
+                    <p>Мне интересен синтез технологий и эстетики. В своих проектах я стараюсь избегать шаблонных решений, уделяя внимание типографике, ритму и деталям.</p>
+                </div>
+                <div class="education-block" id="education">
+                    <h3>Образование</h3>
+                    <ul class="timeline">
+                        <li>
+                            <span class="year">2022 — 2027</span>
+                            <span class="place">СПбГУПТД</span>
+                            <span class="desc">Прикладная информатика в дизайне, бакалавриат</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Навыки -->
+        <section id="skills" class="section skills-section">
+            <h2>Навыки</h2>
+            <div class="skills-list">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+                <span>Figma</span>
+                <span>Adobe Illustrator</span>
+                <span>Photoshop</span>
+                <span>Типографика</span>
+                <span>Вёрстка</span>
+                <span>Прототипирование</span>
+            </div>
+        </section>
+
+        <!-- Проекты -->
+        <section id="projects" class="section projects-section">
+            <div class="projects-header">
+                <h2>Проекты</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="characters">Концепты персонажей</button>
+                    <button class="filter-btn" data-filter="graphic">Графика</button>
+                </div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- 1. Концепты персонажей (Веб-страница портфолио — учебный проект) -->
+                <article class="project-card" data-category="characters">
+                    <div class="card-img">
+                        <img src="img/characters.jpg" alt="Веб-страница портфолио">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">Учебный проект</span>
+                        <h3>Веб-страница портфолио</h3>
+                        <p>Адаптивный сайт-визитка с реализацией фильтрации и темной темы на чистом JavaScript.</p>
+                    </div>
+                </article>
+
+                <!-- 2. Графика (Постер HADES TOWN с QR) -->
+                <article class="project-card" data-category="graphic">
+                    <div class="card-img">
+                        <img src="img/poster_hades.jpg" alt="Постер Hades Town">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">Графический дизайн</span>
+                        <h3>Афиша «Hades Town»</h3>
+                        <p>Разработка постера в жанре хоррор. Работа с текстурой, типографикой и мрачной эстетикой.</p>
+                    </div>
+                </article>
+
+                <!-- 3. Концепты персонажей (Иллюстрация животных) -->
+                <article class="project-card" data-category="characters">
+                    <div class="card-img">
+                        <img src="img/illustration.jpg" alt="Иллюстрация животных">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">Иллюстрация</span>
+                        <h3>Серия персонажей</h3>
+                        <p>Создание антропоморфных персонажей для учебного проекта. Разработка характеров и пластики.</p>
+                    </div>
+                </article>
+
+                <!-- 4. Графика (Плакат Happy Birthday) -->
+                <article class="project-card" data-category="graphic">
+                    <div class="card-img">
+                        <img src="img/poster_bday.jpg" alt="Плакат Happy Birthday">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">Типографика</span>
+                        <h3>Плакат «Happy Birthday»</h3>
+                        <p>Эксперимент с наложением шрифтов и текстур. Создание праздничного настроения через контраст.</p>
+                    </div>
+                </article>
+            </div>
+            <p id="no-projects" class="hidden">В этой категории пока нет проектов.</p>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts" class="section contacts-section">
+            <h2>Связаться</h2>
+            <div class="contact-links">
+                <a href="mailto:pelladadasha@gmail.com">pelladadasha@gmail.com</a>
+                <a href="https://t.me/pendeltur" target="_blank" rel="noopener noreferrer">@pendeltur</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Создано с помощью DeepSeek. Реализованные функции JavaScript: фильтрация проектов, переключение светлой/тёмной темы, мобильное меню.</p>
+        <p>&copy; 2025 Дарья Казакова</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
